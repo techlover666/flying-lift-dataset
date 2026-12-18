@@ -1,0 +1,342 @@
+{
+    "layout_file": "examples/8x3.csv",
+    "fill_level": 0.33,
+    "max_priority": 0,
+    "height": 1,
+    "seed": 1,
+    "fleet_size": 2,
+    "vehicle_speed": 1,
+    "handling_time": 1,
+    "rs_max": 200,
+    "as_max": 100,
+    "time_window_length": 50,
+    "sink": true,
+    "source": true,
+    "bay_info": {
+        "8x3 Bay at row 1, column 1, access_points [1, 2, 3, 4, 5, 6, 7, 8]": {
+            "x": 1,
+            "y": 1,
+            "width": 8,
+            "length": 3,
+            "access_directions": [
+                "south"
+            ],
+            "access_point_ids": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+            ]
+        }
+    },
+    "sink_info": {
+        "1x1 Sink at row 5, column 8, access_points [9]": {
+            "x": 8,
+            "y": 5,
+            "width": 1,
+            "length": 1,
+            "access_directions": [
+                "south"
+            ],
+            "access_point_ids": [
+                9
+            ]
+        }
+    },
+    "source_info": {
+        "1x1 Source at row 5, column 1, access_points [0]": {
+            "x": 1,
+            "y": 5,
+            "width": 1,
+            "length": 1,
+            "access_directions": [
+                "south"
+            ],
+            "access_point_ids": [
+                0
+            ]
+        }
+    },
+    "initial_state": {
+        "8x3 Bay at row 1, column 1, access_points [1, 2, 3, 4, 5, 6, 7, 8]": [
+            [
+                [
+                    4
+                ],
+                [
+                    7
+                ],
+                [
+                    5
+                ],
+                [
+                    1
+                ],
+                [
+                    6
+                ],
+                [
+                    3
+                ],
+                [
+                    2
+                ],
+                [
+                    8
+                ]
+            ],
+            [
+                [
+                    0
+                ],
+                [
+                    0
+                ],
+                [
+                    0
+                ],
+                [
+                    0
+                ],
+                [
+                    0
+                ],
+                [
+                    0
+                ],
+                [
+                    0
+                ],
+                [
+                    0
+                ]
+            ],
+            [
+                [
+                    0
+                ],
+                [
+                    0
+                ],
+                [
+                    0
+                ],
+                [
+                    0
+                ],
+                [
+                    0
+                ],
+                [
+                    0
+                ],
+                [
+                    0
+                ],
+                [
+                    0
+                ]
+            ]
+        ]
+    },
+    "access_points": [
+        {
+            "ap_id": 0,
+            "direction": "south",
+            "stack_x": 0,
+            "stack_y": 0,
+            "global_x": 1,
+            "global_y": 6
+        },
+        {
+            "ap_id": 1,
+            "direction": "south",
+            "stack_x": 0,
+            "stack_y": 2,
+            "global_x": 1,
+            "global_y": 4
+        },
+        {
+            "ap_id": 2,
+            "direction": "south",
+            "stack_x": 1,
+            "stack_y": 2,
+            "global_x": 2,
+            "global_y": 4
+        },
+        {
+            "ap_id": 3,
+            "direction": "south",
+            "stack_x": 2,
+            "stack_y": 2,
+            "global_x": 3,
+            "global_y": 4
+        },
+        {
+            "ap_id": 4,
+            "direction": "south",
+            "stack_x": 3,
+            "stack_y": 2,
+            "global_x": 4,
+            "global_y": 4
+        },
+        {
+            "ap_id": 5,
+            "direction": "south",
+            "stack_x": 4,
+            "stack_y": 2,
+            "global_x": 5,
+            "global_y": 4
+        },
+        {
+            "ap_id": 6,
+            "direction": "south",
+            "stack_x": 5,
+            "stack_y": 2,
+            "global_x": 6,
+            "global_y": 4
+        },
+        {
+            "ap_id": 7,
+            "direction": "south",
+            "stack_x": 6,
+            "stack_y": 2,
+            "global_x": 7,
+            "global_y": 4
+        },
+        {
+            "ap_id": 8,
+            "direction": "south",
+            "stack_x": 7,
+            "stack_y": 2,
+            "global_x": 8,
+            "global_y": 4
+        },
+        {
+            "ap_id": 9,
+            "direction": "south",
+            "stack_x": 0,
+            "stack_y": 0,
+            "global_x": 8,
+            "global_y": 6
+        }
+    ],
+    "unit_loads": [
+        {
+            "id": 9,
+            "retrieval_start": 219,
+            "retrieval_end": 249,
+            "arrival_start": 0,
+            "arrival_end": 15
+        },
+        {
+            "id": 14,
+            "retrieval_start": 245,
+            "retrieval_end": 275,
+            "arrival_start": 115,
+            "arrival_end": 145
+        },
+        {
+            "id": 1,
+            "retrieval_start": 271,
+            "retrieval_end": 301,
+            "arrival_start": -100,
+            "arrival_end": -50
+        },
+        {
+            "id": 11,
+            "retrieval_start": 297,
+            "retrieval_end": 327,
+            "arrival_start": 37,
+            "arrival_end": 67
+        },
+        {
+            "id": 13,
+            "retrieval_start": 323,
+            "retrieval_end": 353,
+            "arrival_start": 89,
+            "arrival_end": 119
+        },
+        {
+            "id": 12,
+            "retrieval_start": 349,
+            "retrieval_end": 379,
+            "arrival_start": 63,
+            "arrival_end": 93
+        },
+        {
+            "id": 15,
+            "retrieval_start": 375,
+            "retrieval_end": 405,
+            "arrival_start": 141,
+            "arrival_end": 171
+        },
+        {
+            "id": 3,
+            "retrieval_start": 401,
+            "retrieval_end": 431,
+            "arrival_start": -100,
+            "arrival_end": -50
+        },
+        {
+            "id": 7,
+            "retrieval_start": 427,
+            "retrieval_end": 457,
+            "arrival_start": -100,
+            "arrival_end": -50
+        },
+        {
+            "id": 10,
+            "retrieval_start": 453,
+            "retrieval_end": 483,
+            "arrival_start": 11,
+            "arrival_end": 41
+        },
+        {
+            "id": 5,
+            "retrieval_start": 479,
+            "retrieval_end": 509,
+            "arrival_start": -100,
+            "arrival_end": -50
+        },
+        {
+            "id": 2,
+            "retrieval_start": 505,
+            "retrieval_end": 535,
+            "arrival_start": -100,
+            "arrival_end": -50
+        },
+        {
+            "id": 6,
+            "retrieval_start": 531,
+            "retrieval_end": 561,
+            "arrival_start": -100,
+            "arrival_end": -50
+        },
+        {
+            "id": 4,
+            "retrieval_start": 557,
+            "retrieval_end": 587,
+            "arrival_start": -100,
+            "arrival_end": -50
+        },
+        {
+            "id": 8,
+            "retrieval_start": 583,
+            "retrieval_end": 613,
+            "arrival_start": -100,
+            "arrival_end": -50
+        },
+        {
+            "id": 16,
+            "retrieval_start": 609,
+            "retrieval_end": 639,
+            "arrival_start": 167,
+            "arrival_end": 197
+        }
+    ]
+}

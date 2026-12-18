@@ -1,0 +1,26 @@
+{
+  "interval": [
+    240,
+    120,
+    80,
+    60
+  ],
+  "start": 0,
+  "seed": 0,
+  "converted": "converted_v2",
+  "out_dir": "merged_125",
+  "windows": [
+    300,
+    150,
+    100,
+    75
+  ],
+  "_说明": {
+    "interval": "各 n 的刷新间隔（秒），n=1..4；n=1 取 240 s（4 min）",
+    "windows": "各 n 的时间窗（秒）；窗 = 1.25 × 刷新间隔",
+    "converted": "转换后单个算例所在目录",
+    "out_dir": "合并输出目录",
+    "改法": "改这里 → 运行 python make_dataset.py；也可用命令行 --interval / --windows 覆盖"
+  },
+  "source_root": "source_instances"
+}
